@@ -1,0 +1,16 @@
+ENS ACADEMY PORTABLE v1.4.1
+
+INICIO
+1. Extrae el ZIP completo.
+2. Abre index.html con doble clic en tu navegador (Chrome, Edge o Firefox).
+3. Al arrancar verás una breve introducción (avanza sola o con «Continuar») y después la bienvenida: «Entrar en la herramienta» o «Ver la guía de uso». También puedes cerrarla con Escape.
+
+CARACTERÍSTICAS
+- Aplicación íntegramente en español, sin motor de traducción.
+- Funciona sin conexión, sin servidor, sin instalación y sin dependencias externas.
+- Tu progreso se guarda en este navegador; puedes exportarlo e importarlo en JSON desde Mi perfil.
+
+PRUEBAS (opcionales)
+Consulta tests/README.txt.
+
+Material formativo: NEXUS DIGITAL y sus datos son ficticios. No es una herramienta oficial ni acredita conformidad con el ENS.
