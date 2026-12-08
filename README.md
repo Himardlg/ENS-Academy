@@ -82,16 +82,6 @@ tests/            Pruebas estáticas, de contenido, de motores y E2E
 CHANGELOG.md      Historial de versiones
 ```
 
-## Pruebas (opcionales)
-
-```bash
-python tests/test_static.py
-node tests/test_render_node.js
-pip install playwright && playwright install chromium
-python tests/test_content.py
-python tests/test_engines.py
-python tests/e2e_playwright.py
-```
 
 Más detalle en [`tests/README.txt`](tests/README.txt).
 
@@ -99,6 +89,8 @@ Más detalle en [`tests/README.txt`](tests/README.txt).
 
 **Himar de León González**<br>
 Consultor GRC · Ciberseguridad · Gobernanza de IA
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Himar%20de%20León%20González-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himar-de-leon-gonzalez)
 
 [GitHub: @Himardlg](https://github.com/Himardlg)
 
