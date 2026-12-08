@@ -96,7 +96,7 @@ Consultor GRC · Ciberseguridad · Gobernanza de IA
 
 ## Licencia
 
-[MIT](LICENSE). Los textos oficiales (BOE, guías del CCN) tienen sus propias condiciones y no quedan cubiertos por esta licencia.
+[GPL-3.0](LICENSE). Los textos oficiales (BOE, guías del CCN) tienen sus propias condiciones y no quedan cubiertos por esta licencia.
 
 ## Versión
 
