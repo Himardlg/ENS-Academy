@@ -1,0 +1,7 @@
+id;nombre;tipo;responsable;proveedor;soporta;depende
+x1;Servidor ficheros;Infra;Sistemas;;Gestión documental NEXUS-GD;Base de datos PostgreSQL gestionada
+x2;Portátiles;Equipos;Soporte;ProvX;Servicio inexistente;Servidor ficheros|nada
+;;;;;;
+x3;Base de datos PostgreSQL gestionada;Datos;;;;
+x1;Repetido;Infra;;;;
+"Linea ""rara""";Hoja;Equipos;;;;
